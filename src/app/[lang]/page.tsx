@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!validated) return {};
   const c = siteConfig[validated]!;
   return {
-    title: c.seoTitle,
+    // absolute: the home title is complete as written, no "| brand" suffix from the layouts
+    title: { absolute: c.seoTitle },
     description: c.seoDescription,
     alternates: {
       canonical: `/${validated}`,
