@@ -91,28 +91,15 @@ export const siteConfig: SiteConfig = {
   "fr": {
     "brandName": "Débarras Gatineau",
     "tagline": "Votre solution de débarras rapide et fiable",
-    "heroHeadline": "Service de Débarras Professionnel à Gatineau",
-    "heroSubheadline": "Nous enlevons vos encombrants rapidement et de manière responsable. Service courtois, prix transparents et disponibilité sept jours sur sept dans toute la région de Gatineau.",
+    "heroHeadline": "Ramassage de meubles et d'encombrants à Gatineau",
+    "heroSubheadline": "Vieux meubles, électroménagers, matelas, maison ou logement à vider : l'enlèvement est organisé rapidement et de manière responsable. Service courtois, prix transparents, sept jours sur sept dans toute la région de Gatineau.",
     "aboutPageContent": "Débarras Gatineau est une entreprise locale fondée par des résidents de la région qui comprennent les besoins uniques de notre communauté. Depuis nos débuts, nous avons aidé des centaines de familles, d'entreprises et de propriétaires à reprendre le contrôle de leurs espaces en enlevant les encombrants de manière efficace et respectueuse de l'environnement.\n\nNotre mission est simple : offrir un service de débarras professionnel qui allie rapidité, transparence et responsabilité écologique. Nous croyons que chaque projet mérite une attention personnalisée, qu'il s'agisse d'un simple ramassage de meubles ou d'un débarras complet de propriété. Notre équipe formée traite chaque client avec respect et chaque bien avec soin.\n\nCe qui nous distingue, c'est notre engagement envers le recyclage et la donation. Nous ne nous contentons pas de tout jeter au dépotoir. Nous trions soigneusement les articles récupérables, nous donnons ce qui peut servir à des organismes locaux et nous recyclons les matériaux appropriés. Cette approche responsable réduit notre empreinte écologique tout en aidant notre communauté.\n\nNous desservons fièrement Hull, Aylmer, Buckingham, Masson-Angers et tous les secteurs de Gatineau. Notre flotte de camions nous permet d'intervenir rapidement, souvent le jour même. Nos prix sont établis sur place après évaluation du volume, sans frais cachés ni surprises.\n\nFaites confiance à une équipe locale qui connaît la région et qui se soucie de votre satisfaction. Contactez Débarras Gatineau dès aujourd'hui pour un service rapide, courtois et respectueux de l'environnement. Nous sommes prêts à vous aider à retrouver votre espace.",
     "servicesIntro": "Nous offrons une gamme complète de services de débarras adaptés à vos besoins spécifiques. Que vous soyez un particulier, une entreprise ou un gestionnaire immobilier, notre équipe a l'expertise pour gérer votre projet efficacement.",
     "serviceAreaHeading": "Service mobile dans toute la région",
-    "seoTitle": "Débarras Gatineau | Enlèvement d'encombrants rapide",
-    "seoDescription": "Service de débarras professionnel à Gatineau. Enlèvement rapide et responsable de vos encombrants. Prix transparents, disponible 7 jours. Appelez maintenant!",
-    "primaryKeyword": "débarras Gatineau",
-    "testimonials": [
-      {
-        "quote": "Service impeccable! Ils sont venus le jour même et ont tout enlevé en moins d'une heure. L'équipe était professionnelle et courtoise. Je recommande sans hésiter!",
-        "author": "Marie-Claude B."
-      },
-      {
-        "quote": "J'avais un sous-sol rempli de vieux meubles et d'objets accumulés depuis des années. Débarras Gatineau a tout enlevé rapidement et à un prix très raisonnable. Excellent travail!",
-        "author": "François L."
-      },
-      {
-        "quote": "Après la vente de la maison de mes parents, j'avais besoin d'un débarras complet. L'équipe a été respectueuse, efficace et a même donné plusieurs articles encore utilisables. Merci beaucoup!",
-        "author": "Isabelle D."
-      }
-    ],
+    "seoTitle": "Ramassage de meubles et d'encombrants à Gatineau | Débarras Gatineau",
+    "seoDescription": "Ramassage de meubles, d'électroménagers et d'encombrants à Gatineau, Hull et Aylmer. Maison, logement ou garage à vider, succession, débris de rénovation. Soumission gratuite, 7 jours sur 7.",
+    "primaryKeyword": "ramassage de meubles Gatineau",
+    "testimonials": [],
     "services": [
       {
         "slug": "debarras-residentiel",
@@ -214,23 +201,10 @@ export const siteConfig: SiteConfig = {
     "aboutPageContent": "Gatineau Junk Removal is a locally-owned business founded by residents who understand the unique needs of our community. Since our beginning, we've helped hundreds of families, businesses, and property owners reclaim their spaces by removing junk efficiently and in an environmentally responsible manner.\n\nOur mission is simple: to provide professional junk removal service that combines speed, transparency, and ecological responsibility. We believe every project deserves personalized attention, whether it's a simple furniture pickup or a complete property cleanout. Our trained team treats every customer with respect and every item with care.\n\nWhat sets us apart is our commitment to recycling and donation. We don't just haul everything to the landfill. We carefully sort recoverable items, donate what can still be used to local charities, and recycle appropriate materials. This responsible approach reduces our environmental footprint while helping our community.\n\nWe proudly serve Hull, Aylmer, Buckingham, Masson-Angers, and all sectors of Gatineau. Our fleet of trucks allows us to respond quickly, often same-day. Our prices are established on-site after volume assessment, with no hidden fees or surprises.\n\nTrust a local team that knows the region and cares about your satisfaction. Contact Gatineau Junk Removal today for fast, courteous, and environmentally responsible service. We're ready to help you reclaim your space.",
     "servicesIntro": "We offer a complete range of junk removal services tailored to your specific needs. Whether you're a homeowner, business, or property manager, our team has the expertise to handle your project efficiently.",
     "serviceAreaHeading": "Mobile service throughout the region",
-    "seoTitle": "Gatineau Junk Removal | Fast Junk Hauling Service",
-    "seoDescription": "Professional junk removal service in Gatineau. Fast and responsible removal of your unwanted items. Transparent pricing, available 7 days. Call now!",
+    "seoTitle": "Junk Removal Gatineau | Furniture Pickup and House Cleanouts",
+    "seoDescription": "Junk removal in Gatineau, Hull and Aylmer: furniture and appliance pickup, house and estate cleanouts, renovation debris. Free quote, 7 days a week.",
     "primaryKeyword": "junk removal Gatineau",
-    "testimonials": [
-      {
-        "quote": "Impeccable service! They came the same day and removed everything in less than an hour. The team was professional and courteous. I highly recommend them!",
-        "author": "Sarah M."
-      },
-      {
-        "quote": "I had a basement full of old furniture and items accumulated over years. Gatineau Junk Removal cleared everything quickly and at a very reasonable price. Excellent work!",
-        "author": "Michael T."
-      },
-      {
-        "quote": "After selling my parents' house, I needed a complete cleanout. The team was respectful, efficient, and even donated several items that were still usable. Thank you so much!",
-        "author": "Jennifer K."
-      }
-    ],
+    "testimonials": [],
     "services": [
       {
         "slug": "residential-junk-removal",
